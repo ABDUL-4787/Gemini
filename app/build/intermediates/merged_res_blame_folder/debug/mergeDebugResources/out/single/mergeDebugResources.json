@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.example.geminichat.app-debug-59:/drawable_ai_orb_glow.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/drawable/ai_orb_glow.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/anim_fade_in.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/xml_backup_rules.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/layout_activity_welcome.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/anim_orb_pulse.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/anim/orb_pulse.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.geminichat.app-debug-59:/drawable_ai_orb_core.xml.flat",
+        "source": "com.example.geminichat.app-main-61:/drawable/ai_orb_core.xml"
+    }
+]
